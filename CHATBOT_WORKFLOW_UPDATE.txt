@@ -1,0 +1,20 @@
+V4CAREER CHATBOT WORKFLOW UPDATE
+
+The chatbot now follows this card sequence:
+1. Welcome: "Thanks for choosing us. How can I help you?"
+2. Fresher / Experience cards. Experience is intentionally left without a journey.
+3. Fresher education: Arts & Science / Engineering.
+4. Passed-out year cards.
+5. Problem statement cards: PS1, PS2, PS3, PS4.
+6. Cause and Root of the cause messages.
+7. V4Career Solution card.
+8. Solution 1 / Solution 2 cards.
+9. Solution content placeholder supports message text or a video URL.
+10. Outcomes and benefits.
+11. Testimonials.
+12. About V4Career.
+13. Contact V4Career Team.
+
+Content is intentionally placeholder-only: PS1-PS4, Cause, Root of the cause, Solution 1/2 and message/video URL placeholders. No student-specific or programme content has been populated.
+
+The chatbot's free-text fallback is rule-based and does not call the /api/chat endpoint.
